@@ -1,0 +1,15 @@
+.section-planets {
+  width: 100vw;
+  height: 75%;
+  max-width: 1024px;
+  display: flex;
+  flex-direction: column;
+  /* background-color: green; */
+  color: var(--letter-color-dark);
+  margin: 0;
+  padding: 0;
+}
+
+h2 {
+  margin: 0;
+}

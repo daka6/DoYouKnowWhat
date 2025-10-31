@@ -1,0 +1,53 @@
+.main-login {
+  max-width: 650px;
+  width: 300vw;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+}
+
+.astro {
+  width: 200px;
+  height: 200px;
+  /* background-color: blueviolet; */
+}
+.alien {
+  width: 200px;
+  height: 200px;
+  /* background-color: aqua; */
+}
+
+.image-container {
+  width: 40%;
+}
+.log-container {
+  width: 500px;
+  display: flex;
+  flex-wrap: wrap;
+}
+.main-login-title {
+  width: 100%;
+  margin-top: 10px;
+  color: azure;
+}
+.main-login-btn,
+.login-create-credential {
+  width: 120px;
+  height: 55px;
+  margin: 30px 40px;
+  padding: 2px;
+  font-family: OPENDYSLEXIC;
+  background-color: blueviolet;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: azure;
+}
+
+button:active {
+  transform: scale(0.9);
+}
+button:hover {
+  background-color: rgb(195, 153, 235);
+}

@@ -1,0 +1,33 @@
+:root {
+  --bg-color-dark: rgb(7, 7, 68);
+  --letter-color-dark: rgb(247, 244, 244);
+  --red-button: red;
+}
+html {
+  box-sizing: border-box;
+  background-color: var(--bg-color-dark);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  height: 100%;
+  margin: 0;
+  font-family: OPENDYSLEXIC;
+  place-items: center;
+}
+@font-face {
+  font-family: "OPENDYSLEXIC";
+  src: url("./assets/fonts/OpenDyslexic-BoldItalic.otf") format("truetype");
+}
+
+#root {
+  max-width: 1024px;
+  height: 100vh;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
