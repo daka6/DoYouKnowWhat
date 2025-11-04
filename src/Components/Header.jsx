@@ -6,10 +6,12 @@ import { Link } from "react-router-dom";
 export default function Header() {
   return (
     <header className="header">
-      <div className="logo-container">
-        <img src={craft} alt="craft" />
-        <img src={astro} alt="astro" />
-      </div>
+      <Link to="/">
+        <div className="logo-container">
+          <img src={craft} alt="craft" />
+          <img src={astro} alt="astro" />
+        </div>
+      </Link>
       <nav>
         <ul className="header-navbar">
           <Link className="link" to="home">

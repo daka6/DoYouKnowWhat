@@ -4,10 +4,10 @@ import { Link } from "react-router-dom";
 export default function Footer() {
   return (
     <footer className="footer">
-      <p>
+      <span>
         <Link to="aboutme">About me</Link>
-      </p>
-      <p>2025 daDotKa</p>
+      </span>
+      <span className="dadotka">2025 daDotKa</span>
     </footer>
   );
 }

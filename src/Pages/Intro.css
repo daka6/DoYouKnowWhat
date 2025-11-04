@@ -1,0 +1,173 @@
+.intro-layout {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.star-container {
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(#092347, #000);
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.space-1 {
+  --size: 2px;
+  --space-layer: 4vw 50vh 0 #fff, 18vw 88vh 0 #fff, 50vw 99vh 0 #fff,
+    75vw 35vh 0 #fff, 47vw 60vh 0 #fff, 88vw 78vh 0 #fff, 10vw 23vh 0 #fff,
+    75vw 92vh 0 #fff, 60vw 5vh 0 #fff, 16vw 28vh 0 #fff, 50vw 36vh 0 #fff,
+    77vw 37vh 0 #fff, 16vw 48vh 0 #fff, 36vw 59vh 0 #fff, 22vw 22vh 0 #fff,
+    29vw 5vh 0 #fff;
+  width: var(--size);
+  height: var(--size);
+  background: #fff;
+  box-shadow: var(--space-layer);
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 75%;
+
+  /* animation: moveStar var(--duration, 15s) linear infinite; */
+}
+.space-2 {
+  --size: 2px;
+  --space-layer: 44vw 53vh 0 #b6b4b4, 68vw 20vh 0 #b6b4b4, 80vw 29vh 0 #b6b4b4,
+    25vw 68vh 0 #b6b4b4, 64vw 57vh 0 #b6b4b4, 88vw 18vh 0 #b6b4b4,
+    40vw 39vh 0 #b6b4b4, 13vw 78vh 0 #b6b4b4, 44vw 3vh 0 #b6b4b4,
+    68vw 15vh 0 #b6b4b4, 80vw 24vh 0 #b6b4b4, 25vw 64vh 0 #b6b4b4,
+    64vw 56vh 0 #b6b4b4, 88vw 12vh 0 #b6b4b4, 40vw 31vh 0 #b6b4b4,
+    13vw 73vh 0 #b6b4b4, 14vw 51vh 0 #b6b4b4, 28vw 24vh 0 #b6b4b4,
+    90vw 23vh 0 #b6b4b4, 45vw 67vh 0 #b6b4b4, 84vw 51vh 0 #b6b4b4,
+    58vw 10vh 0 #b6b4b4, 20vw 30vh 0 #b6b4b4, 13vw 70vh 0 #b6b4b4;
+  width: var(--size);
+  height: var(--size);
+  background: #b6b4b4;
+  box-shadow: var(--space-layer);
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 75%;
+
+  /* animation: moveStar var(--duration, 30s) linear infinite; */
+}
+.space-3 {
+  --size: 2px;
+  --space-layer: 7vw 5vh 0 rgb(247, 117, 117), 65vw 88vh 0 red,
+    96vw 79vh 0 rgb(92, 2, 2), 83vw 97vh 0 red, 76vw 50vh 0 rgb(247, 117, 117),
+    45vw 75vh 0 red, 36vw 2vh 0 rgb(92, 2, 2), 53vw 10vh 0 red,
+    1vw 25vh 0 rgb(247, 117, 117), 95vw 58vh 0 red, 76vw 69vh 0 rgb(92, 2, 2),
+    63vw 17vh 0 red, 36vw 30vh 0 rgb(247, 117, 117), 15vw 55vh 0 red,
+    16vw 2vh 0 rgb(92, 2, 2), 3vw 15vh 0 red;
+  width: var(--size);
+  height: var(--size);
+  background: #fff;
+  box-shadow: var(--space-layer);
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 75%;
+
+  /* animation: moveStar var(--duration, 25s) linear infinite; */
+}
+@keyframes moveStar {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-100vh);
+  }
+}
+.ready {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.message {
+  width: 0;
+  z-index: 2;
+  color: chartreuse;
+  overflow: hidden;
+  border-right: 0.15em solid chartreuse;
+  white-space: nowrap;
+  margin: 0 auto;
+
+  animation: typing 5s steps(40) forwards, blink-caret 0.75s step-end infinite;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: max-content;
+  }
+}
+@keyframes blink-caret {
+  from,
+  to {
+    border-color: transparent;
+  }
+  50% {
+    border-color: chartreuse;
+  }
+}
+.message-2 {
+  width: 200px;
+  z-index: 2;
+  color: chartreuse;
+  opacity: 0;
+  animation: show 30s infinite;
+  animation-delay: 5.5s;
+}
+@keyframes show {
+  to {
+    opacity: 1;
+  }
+}
+
+.animation-container {
+  width: 80%;
+  height: 30%;
+  margin-top: 10%;
+  position: relative;
+}
+.craft-animated {
+  width: 60px;
+  height: 60px;
+  position: absolute;
+
+  offset-path: ellipse(300px 100px);
+  offset-rotate: auto 280deg;
+  animation: fly 20s linear infinite, flame 0.05s ease-in-out infinite alternate;
+  animation-direction: reverse;
+}
+@keyframes fly {
+  from {
+    offset-distance: 0%;
+  }
+  to {
+    offset-distance: 100%;
+  }
+}
+
+@keyframes flame {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.1);
+    opacity: 0.8;
+  }
+}
+
+.intro-navlink {
+  z-index: 1;
+  position: absolute;
+  top: 70%;
+}
