@@ -1,0 +1,73 @@
+.header {
+  width: 100%;
+  height: 18%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  /* background-color: blueviolet; */
+}
+
+.header-logo-container {
+  width: fit-content;
+  display: flex;
+  /* background-color: yellow; */
+  img {
+    width: 100px;
+  }
+}
+
+.header-nav {
+  width: 70%;
+  height: 100%;
+  /* background-color: green; */
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.header-link {
+  width: 25%;
+  font-family: OPENDYSLEXIC;
+  font-size: 1.1rem;
+  text-decoration: none;
+  color: var(--letter-color-dark);
+  text-align: center;
+}
+.header-link:hover {
+  color: blueviolet;
+}
+
+/************************************************************/
+/*MENU*/
+.menu-wrapper {
+  width: 25%;
+  position: relative;
+}
+
+.menu-wrapper:hover {
+  color: blueviolet;
+}
+
+.menu {
+  width: 100%;
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+}
+
+.menu-wrapper:hover .menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.menu-planets-link {
+  text-decoration: none;
+  padding: 5px;
+  color: var(--letter-color-dark);
+}
+.menu-planets-link:hover {
+  color: chartreuse;
+}

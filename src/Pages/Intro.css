@@ -87,26 +87,26 @@
   flex-direction: column;
   align-items: center;
 }
+
 .message {
-  width: 0;
   z-index: 2;
+  display: inline-block;
   color: chartreuse;
   overflow: hidden;
   border-right: 0.15em solid chartreuse;
   white-space: nowrap;
-  margin: 0 auto;
-
   animation: typing 5s steps(40) forwards, blink-caret 0.75s step-end infinite;
 }
 
 @keyframes typing {
   from {
-    width: 0;
+    width: 0ch;
   }
   to {
-    width: max-content;
+    width: 40ch;
   }
 }
+
 @keyframes blink-caret {
   from,
   to {

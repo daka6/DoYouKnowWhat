@@ -1,13 +1,13 @@
-.section-planets {
+.planets-page {
   width: 100vw;
-  height: 65%;
+  height: 75%;
   max-width: 1024px;
-  min-width: 768px;
+  color: var(--letter-color-dark);
+  max-width: 1024px;
   display: flex;
   flex-direction: column;
-  /* background-color: green; */
-  color: var(--letter-color-dark);
-  margin: 0;
-  padding: 0;
-}
+  justify-content: center;
+  align-items: center;
 
+  /* background-color: green; */
+}
