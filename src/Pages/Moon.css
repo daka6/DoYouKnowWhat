@@ -1,0 +1,51 @@
+.moon-section {
+  width: 100vw;
+  height: 80%;
+  max-width: 1024px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: var(--letter-color-dark);
+  perspective: 1000px;
+  /* background-color: green; */
+}
+.moon-page-image-container {
+  position: relative;
+  width: 30%;
+  height: 40%;
+  transform-style: preserve-3d;
+}
+
+.moon-page-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  perspective: 100px;
+  animation: moonRotate 30s infinite linear reverse;
+}
+
+@keyframes moonRotate {
+  from {
+    transform: rotate(0deg) rotateX(0deg);
+  }
+  to {
+    transform: rotateZ(360deg);
+  }
+}
+
+.moon-text-1 {
+  top: 0;
+}
+
+.moon-text-2 {
+  top: 40%;
+  left: 5%;
+}
+.moon-text-3 {
+  top: 40%;
+  right: 5%;
+}

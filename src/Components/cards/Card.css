@@ -1,0 +1,23 @@
+.card {
+  width: 200px;
+  height: 30px;
+  font-size: 0.8rem;
+  padding: 0.3rem;
+  overflow: hidden;
+  interpolate-size: allow-keywords;
+  position: absolute;
+  transition: height 1.5s;
+  box-shadow: none;
+  background-color: transparent;
+}
+
+.card:hover {
+  height: auto;
+}
+
+.title {
+  color: chartreuse;
+}
+.text {
+  color: red;
+}

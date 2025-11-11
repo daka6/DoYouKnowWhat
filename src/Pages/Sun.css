@@ -1,0 +1,72 @@
+.sun-page-section {
+  max-width: 1024px;
+  width: 100vw;
+  height: 80%;
+  display: flex;
+  color: var(--letter-color-dark);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  /* background-color: green; */
+}
+
+.sun-page-image-container {
+  width: 40%;
+  height: 50%;
+}
+
+.sun-page-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  animation: sunMove 2s linear infinite;
+}
+
+@keyframes sunMove {
+  50% {
+    transform: scale(0.95);
+  }
+}
+.sun-page-image-text {
+  width: max-content;
+  z-index: 2;
+  display: inline-block;
+  overflow: hidden;
+  border-right: 0.15em solid rgb(250, 252, 249);
+  white-space: nowrap;
+}
+
+.sun-text-1 {
+  top: 1%;
+}
+
+.sun-text-2 {
+  top: 1%;
+  left: 0;
+}
+
+.sun-text-3 {
+  top: 20%;
+  right: 20%;
+}
+
+.sun-text-4 {
+  top: 20%;
+  left: 20%;
+}
+
+.sun-text-5 {
+  top: 1%;
+  right: 0;
+}
+
+.sun-text-6 {
+  top: 40%;
+  left: 0;
+}
+
+.sun-text-7 {
+  top: 40%;
+  right: 0;
+}

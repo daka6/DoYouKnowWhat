@@ -1,13 +1,112 @@
-.planets-page {
-  width: 100vw;
-  height: 75%;
+/* .planets-page {
   max-width: 1024px;
+  width: 100vw;
+  height: 80%;
+  display: flex;
   color: var(--letter-color-dark);
+  flex-direction: column;
+  align-items: center;
+  background-color: green;
+}
+.card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  .planet-image {
+    width: 85%;
+    float: left;
+  }
+  .planet-name {
+    color: var(--letter-color-dark);
+  }
+}
+
+.slider {
+  display: flex;
+  gap: 0.8rem;
+  justify-content: space-around;
+
+  overflow: hidden;
+  position: relative;
+
+  margin: 0;
+  left: 0;
+  text-align: left;
+  font-size: 0;
+  animation: 5s slidy infinite;
+} */
+
+.planets-page {
+  max-width: 1024px;
+  width: 100vw;
+  height: 80%;
+  display: flex;
+  color: var(--letter-color-dark);
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* background-color: green; */
+}
+
+.planets-container {
+  width: 95%;
+  height: 100%;
+}
+
+.cards-grid-container {
+  width: 100%;
+  height: 90%;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 1.4rem;
+}
+
+.planets-card {
+  width: 100%;
+  height: 95%;
+  border-radius: 1rem;
+  box-shadow: 5px 5px 5px black;
+  background: url("../assets/images/background.png");
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.image-planet-container {
+  width: 95%;
+  height: 80%;
+}
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 1rem;
+  box-shadow: 3px 3px 10px rgb(245, 236, 186);
+  box-shadow: 1px 1px 10px rgb(11, 94, 15);
+}
+.planet {
+  line-height: 3;
+  width: 95%;
+  height: 15%;
+  border-radius: 1rem;
+  background-color: black;
+  box-shadow: 3px 3px 10px rgb(245, 236, 186);
+  box-shadow: 1px 1px 10px rgb(11, 94, 15);
+  color: darkmagenta;
+}
+/*para los demas planets*/
+.planet-section {
+  width: 100vw;
+  height: 80%;
   max-width: 1024px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-
   /* background-color: green; */
+  color: var(--letter-color-dark);
 }

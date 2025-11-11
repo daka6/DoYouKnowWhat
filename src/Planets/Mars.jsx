@@ -1,17 +1,15 @@
 import "../Pages/Planets.css";
 export default function Mars() {
   return (
-      <section className="planet-section">
-        <div className="planet-screen">
-          <div className="title">Mars</div>
-          <article className="item-1">1</article>
-          <article className="item-2">
-            {/* <img src={mercury1} alt="" width={500} /> */}
-          </article>
-          <article className="item-3">3</article>
-          <article className="item-4">4</article>
-          <article className="item-5">5</article>
-        </div>
-      </section>
-    );
+    <section className="planet-section">
+      <div className="planet-screen">
+        <div className="title"></div>
+        <article className="item-1 typing">Mars</article>
+        <article className="item-2"></article>
+        <article className="item-3"></article>
+        <article className="item-4"></article>
+        <article className="item-5"></article>
+      </div>
+    </section>
+  );
 }

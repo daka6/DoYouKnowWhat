@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import "./Footer.css";
+
+import "./LayoutPage.css";
 
 export default function Footer() {
   return (

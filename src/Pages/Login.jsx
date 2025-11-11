@@ -1,7 +1,6 @@
-import astro from "../assets/images/astro.png";
-import alien from "../assets/images/alien-2.png";
+import astro from "../assets/images/pixel-astro.png";
+import alien from "../assets/images/pixel-alien.png";
 import "./Login.css";
-
 
 export default function Login() {
   return (

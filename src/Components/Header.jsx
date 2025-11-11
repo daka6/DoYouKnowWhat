@@ -1,8 +1,11 @@
 import React from "react";
-import "./Header.css";
-import astro from "../assets/images/astro.png";
-import craft from "../assets/images/cohete.png";
 import { Link } from "react-router-dom";
+
+import "./LayoutPage.css";
+// import craft from "../assets/images/pixel-craft.png";
+// import astro from "../assets/images/pixel-astro.png";
+import craft from "../assets/images/pixel-craft2.png";
+import astro from "../assets/images/pixel-astro2.png";
 import Menu from "./Menu/Menu";
 
 export default function Header() {
@@ -10,8 +13,8 @@ export default function Header() {
     <header className="header">
       <Link to="/">
         <div className="header-logo-container">
-          <img src={craft} alt="craft" />
-          <img src={astro} alt="astro" />
+          <img src={craft} alt="craft" className="header-images" />
+          <img src={astro} alt="astro" className="header-images" />
         </div>
       </Link>
       <nav className="header-nav">
@@ -19,6 +22,12 @@ export default function Header() {
           Home
         </Link>
         <Menu />
+        <Link to="moon" className="header-link">
+          Moon
+        </Link>
+        <Link to="sun" className="header-link">
+          Sun
+        </Link>
         <Link to="curiosities" className="header-link">
           Curiosities
         </Link>
